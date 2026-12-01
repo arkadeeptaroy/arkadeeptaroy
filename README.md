@@ -10,6 +10,7 @@
 
 | Project | Technical overview |
 | :--- | :--- |
+| TidyMac | Local macOS CLI for content-aware file organisation, SHA-256 duplicate detection, storage audits and journal-based undo. |
 | [Anchor](https://github.com/arkadeeptaroy/Anchor) | Client-side regression protection engine using feature locks, dependency graphs, regression tests and acceptance criteria. |
 | [AI Model Comparison](https://github.com/arkadeeptaroy/Ulipsu-AI-Model-Comparison) | Static AI model evaluation dashboard for subtitle translation, with comparative scoring, translation evidence and cost analysis. |
 | [ChapterGrade](https://github.com/arkadeeptaroy/ChapterGrade) | Client-side PDF, DOCX and text readability screening using Spache and Dale–Chall, with subject-aware word-count analysis. |
